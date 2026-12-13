@@ -1,6 +1,6 @@
 <div align="center">
 
-# ChurnLens
+# Telco-Churn-Prediction
 
 ### Predicting telecom customer churn with FT-Transformer, TabNet, Random Forest and XGBoost, evaluated without leakage
 
@@ -9,7 +9,7 @@
 [![XGBoost](https://img.shields.io/badge/XGBoost-tuned-E0A030)](https://xgboost.ai/)
 [![Data: IBM Telco](https://img.shields.io/badge/data-IBM%20Telco%20Churn-1f6feb)](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![CI](https://github.com/aarush-insilico/ChurnLens/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
+[![CI](https://github.com/aarush-insilico/Telco-Churn-Prediction/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
 
 7,032 customers &nbsp;|&nbsp; 5 models &nbsp;|&nbsp; 5 seeds &nbsp;|&nbsp; every number on real, untouched test customers
 
@@ -100,8 +100,8 @@ The numbers in the Results table are the ones to compare against other work.
 ## Quick start
 
 ```bash
-git clone https://github.com/aarush-insilico/ChurnLens.git
-cd ChurnLens
+git clone https://github.com/aarush-insilico/Telco-Churn-Prediction.git
+cd Telco-Churn-Prediction
 pip install -r requirements.txt
 ```
 
@@ -120,7 +120,7 @@ The full 5-seed benchmark takes about 25 minutes on a 2-core CPU, most of it the
 ## Repository layout
 
 ```
-ChurnLens/
+Telco-Churn-Prediction/
 ├── churnlens/
 │   ├── data.py       cleaning, encoding, stratified split, train-only scaling
 │   ├── models.py     FT-Transformer, TabNet, Random Forest, XGBoost, logistic regression
